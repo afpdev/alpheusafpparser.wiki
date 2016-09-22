@@ -1,6 +1,6 @@
 
 Use the parser to find StructuredFields of type **[PTX_PresentationTextData](https://github.com/afpdev/alpheusafpparser/blob/master/src/main/java/com/mgz/afp/ptoca/PTX_PresentationTextData.java)**.
-This PTX_PresentationTextData contain objects of type **[PTOCAControlSequences](https://github.com/afpdev/alpheusafpparser/blob/master/src/main/java/com/mgz/afp/ptoca/controlSequence/PTOCAControlSequence.java)**.
+This PTX_PresentationTextData contain objects of type **[PTOCAControlSequence](https://github.com/afpdev/alpheusafpparser/blob/master/src/main/java/com/mgz/afp/ptoca/controlSequence/PTOCAControlSequence.java)**.
 
 Basically, PTOCAControlSequences are used to set all kind of parameters (like used font ID, positioning, orientation, etc.) for the following text.
 
