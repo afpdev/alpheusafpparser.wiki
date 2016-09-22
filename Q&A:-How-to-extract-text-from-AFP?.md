@@ -6,4 +6,5 @@ Basically, PTOCAControlSequences are used to set all kind of parameters (like us
 
 Finally the actual text is contained in special PTOCAControlSequences of subtype **TRN_TransparentData** which has an attribute **transparentData** that contains the actual text in UTF8, already decoded from [EBCDIC](https://en.wikipedia.org/wiki/EBCDIC).
 
-For reference review the AFP spec for PTOCA (AFPC-0009-03), around Page 103.
+For reference review the AFP spec for [PTOCA (AFPC-0009-03)](http://afpcinc.org/wp-content/uploads/2016/04/PTOCA-Reference-03.pdf) , around Page 103.
+
